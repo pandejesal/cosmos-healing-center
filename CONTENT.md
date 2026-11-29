@@ -90,25 +90,25 @@ Products:
 
 | Name | Image | Categories | Description |
 |---|---|---|---|
-| Love Bracelet | `/images/bracelet-love.webp` | love | Rose, green and clear crystal beads for love and harmony. |
-| Pastel Calm Bracelet | `/images/bracelet-calm.webp` | calm | Pink, purple and green stones in a soft mix for calm. |
-| Relationship Bracelet | `/images/bracelet-relationship.webp` | love | Green, pink and clear beads for relationships and harmony. |
-| Clarity Bracelet | `/images/bracelet-clarity.webp` | clarity | Blue, purple and white beads for clear thinking. |
-| Buddha Charm Bracelet | `/images/bracelet-buddha.webp` | calm, protection | Mixed crystal beads finished with a silver Buddha charm. |
-| Chakra Colour Bracelet | `/images/bracelet-chakra.webp` | calm, clarity | Crystal beads in the seven chakra colours. |
-| Earth & Vitality Bracelet | `/images/bracelet-earth.webp` | calm, protection | Deep blue, black and peach-toned crystal beads. |
-| New Job Opportunity Bracelet | `/images/bracelet-beginnings.webp` | prosperity | Turquoise, purple and clear beads for new job opportunities and fresh starts. |
-| Hamsa Charm Bracelet | `/images/bracelet-hamsa.webp` | protection | Warm-toned crystal beads with a silver hamsa charm. |
-| Balance Bracelet | `/images/bracelet-balance.webp` | calm, clarity | Red, green and golden beads for balance and grounding. |
-| Health, Wealth & Relationship Bracelet | `/images/bracelet-health-wealth.webp` | love, prosperity | Green, pink, purple, golden and dark beads for health, wealth and relationships. |
-| Pyrite & Protection Bracelet | `/images/bracelet-pyrite.webp` | protection, prosperity | Metallic pyrite beads with dark and clear accent stones for protection and grounding. |
+| Love Bracelet | `./images/bracelet-love.webp` | love | Rose, green and clear crystal beads for love and harmony. |
+| Pastel Calm Bracelet | `./images/bracelet-calm.webp` | calm | Pink, purple and green stones in a soft mix for calm. |
+| Relationship Bracelet | `./images/bracelet-relationship.webp` | love | Green, pink and clear beads for relationships and harmony. |
+| Clarity Bracelet | `./images/bracelet-clarity.webp` | clarity | Blue, purple and white beads for clear thinking. |
+| Buddha Charm Bracelet | `./images/bracelet-buddha.webp` | calm, protection | Mixed crystal beads finished with a silver Buddha charm. |
+| Chakra Colour Bracelet | `./images/bracelet-chakra.webp` | calm, clarity | Crystal beads in the seven chakra colours. |
+| Earth & Vitality Bracelet | `./images/bracelet-earth.webp` | calm, protection | Deep blue, black and peach-toned crystal beads. |
+| New Job Opportunity Bracelet | `./images/bracelet-beginnings.webp` | prosperity | Turquoise, purple and clear beads for new job opportunities and fresh starts. |
+| Hamsa Charm Bracelet | `./images/bracelet-hamsa.webp` | protection | Warm-toned crystal beads with a silver hamsa charm. |
+| Balance Bracelet | `./images/bracelet-balance.webp` | calm, clarity | Red, green and golden beads for balance and grounding. |
+| Health, Wealth & Relationship Bracelet | `./images/bracelet-health-wealth.webp` | love, prosperity | Green, pink, purple, golden and dark beads for health, wealth and relationships. |
+| Pyrite & Protection Bracelet | `./images/bracelet-pyrite.webp` | protection, prosperity | Metallic pyrite beads with dark and clear accent stones for protection and grounding. |
 
 *(The "213gm just for 500rs" video caption from WhatsApp is intentionally omitted because the product identity is unclear.)*
 
 Zodiac feature:
 Heading: `Zodiac bracelets`
 Body: `I also have crystal bead bracelets by zodiac sign. Message me your sign and I’ll share what’s available.`
-Image: `/images/bracelet-zodiac.webp`
+Image: `./images/bracelet-zodiac.webp`
 CTA: `Ask about zodiac bracelets`.
 
 Product dialog note: `Message me on WhatsApp to check sizing, pricing and current availability.`

@@ -159,7 +159,7 @@ export function Hero() {
         <div className="heroVisual">
           <div className="heroArch" ref={portraitRef}>
             <img
-              src="/images/swati-portrait.webp"
+              src="./images/swati-portrait.webp"
               alt="Swati Dabhi, Reiki Grandmaster and healer"
               width="380"
               height="675"
@@ -168,7 +168,7 @@ export function Hero() {
           </div>
           <div className="heroCrystal" aria-hidden="true">
             <img
-              src="/images/bracelet-love.webp"
+              src="./images/bracelet-love.webp"
               alt=""
               width="926"
               height="918"

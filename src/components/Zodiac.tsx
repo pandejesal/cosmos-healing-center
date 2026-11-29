@@ -11,7 +11,7 @@ export function Zodiac() {
       <div className="container zodiacGrid">
         <Reveal className="zodiacMedia">
           <img
-            src="/images/bracelet-zodiac.webp"
+            src="./images/bracelet-zodiac.webp"
             alt="Collection of zodiac crystal bead bracelets"
             width="815"
             height="1087"

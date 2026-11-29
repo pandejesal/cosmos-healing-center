@@ -13,7 +13,7 @@ export function About() {
         <Reveal className="aboutImageWrap">
           <div className="aboutImage">
             <img
-              src="/images/swati-about.webp"
+              src="./images/swati-about.webp"
               alt="Swati Dabhi at Cosmos Healing Center"
               width="380"
               height="555"

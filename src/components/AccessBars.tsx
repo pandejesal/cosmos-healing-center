@@ -16,7 +16,7 @@ export function AccessBars() {
       <div className="container accessBarsGrid">
         <Reveal className="accessBarsImage">
           <img
-            src="/images/access-bars.webp"
+            src="./images/access-bars.webp"
             alt="A calm treatment setting for an Access Bars session"
             width="480"
             height="480"
