@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cosmos Healing Center">
+  <rect width="64" height="64" rx="16" fill="#5A2948"/>
+  <g fill="none" stroke="#F7F3EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 47c-7-5-12-11-12-18 0-5 3-9 7-11-1 6 2 10 5 13 3-3 6-7 5-13 4 2 7 6 7 11 0 7-5 13-12 18Z"/>
+    <path d="M32 47V29M21 37c-5-1-8-4-9-8 5 0 8 2 10 5M43 37c5-1 8-4 9-8-5 0-8 2-10 5"/>
+  </g>
+</svg>

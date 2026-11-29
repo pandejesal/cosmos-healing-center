@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.opencode/
+*.log
+review-*.png
+
+# Private working notes from the owner's WhatsApp chat.
+WHATSAPP-NOTES.md
